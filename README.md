@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0090-subsets-ii](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0204-count-primes) |
@@ -33,4 +34,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0204-count-primes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
