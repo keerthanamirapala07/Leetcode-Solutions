@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0058-length-of-last-word](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0058-length-of-last-word) |
 | [0844-backspace-string-compare](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
 ## Design
 |  |
