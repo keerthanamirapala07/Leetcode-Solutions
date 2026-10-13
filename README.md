@@ -22,11 +22,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0090-subsets-ii](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0136-single-number) |
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0204-count-primes](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -91,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0844-backspace-string-compare](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
 ## Design
 |  |
