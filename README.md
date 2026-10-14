@@ -25,12 +25,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0090-subsets-ii](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0231-power-of-two) |
 ## Math
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0231-power-of-two) |
 ## Stack
 |  |
 | ------- |
