@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0231-power-of-two) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0844-backspace-string-compare](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1768-merge-strings-alternately) |
 ## Design
 |  |
@@ -141,4 +143,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/0069-sqrtx) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/keerthanamirapala07/Leetcode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
